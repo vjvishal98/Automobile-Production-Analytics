@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="theme-color" content="#0f172a">
+ <title>Automobile Manufacturing &amp; Production Analytics</title>
+ <link rel="stylesheet" href="dashboard.css">
+ <script defer src="data.js"></script>
+ <script defer src="report.js"></script>
+ <script defer src="charts.js"></script>
+ <script defer src="dashboard.js"></script>
+</head>
+<body>
+ <main id="dashboard">
+  <header class="mast">
+   <svg class="auto" viewBox="0 0 72 36" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M5 26h5m12 0h27m12 0h6l1-8q-2-4-15-5L41 5Q39 4 32 4h-8q-4 0-6 2L9 15l-4 2v9Z"/>
+    <path d="M16 14h29M29 8v6m31 4h5M5 20h4" stroke="#60b5ff"/>
+    <circle cx="16" cy="26" r="5.7"/><circle cx="55" cy="26" r="5.7"/>
+   </svg>
+   <h1 id="heading">Automobile Manufacturing &amp; Production Analytics</h1>
+   <div class="period"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></svg>2023–2025</div>
+  </header>
+  <div id="filters" aria-label="Report filters" role="group"></div>
+  <div id="selection" hidden></div>
+  <section id="cards" aria-label="Key performance indicators"></section>
+  <section id="panels" aria-label="Dashboard charts">
+   <nav id="nav" aria-label="Report pages"></nav>
+  </section>
+  <p class="sr" id="status" aria-live="polite"></p>
+  <noscript>Enable JavaScript to view the interactive report.</noscript>
+ </main>
+ <dialog id="focus" aria-labelledby="focus-title">
+  <header class="dialog-head">
+   <h2 id="focus-title"></h2>
+   <div class="tools">
+    <button id="toggleView" type="button">View data</button>
+    <button id="csv" type="button">Export CSV</button>
+    <button id="close" type="button" aria-label="Close expanded chart"></button>
+   </div>
+  </header>
+  <div id="focus-body"></div>
+ </dialog>
+ <div id="tip" role="tooltip" hidden></div>
+</body>
+</html>
